@@ -1,0 +1,109 @@
+.login-card h1{
+    text-align: center;
+    margin-bottom: 25px;
+    color: rgb(42, 106, 165);
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5eaed;
+    padding: 40px 15px;
+}
+
+form {
+    max-width: 650px;
+    margin: auto;
+    background: #ffffff;
+    padding: 35px;
+    border-radius: 18px;
+    box-shadow: 0 8px 25px rgba(79, 200, 192, 0.18);
+    border-top: 7px solid #44aa92;
+}
+
+form h1 {
+    color: #0099c0;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.form-label {
+    display: block;
+    color: #4dac90;
+    font-weight: bold;
+    margin-bottom: 9px;
+    font-size: 15px;
+}
+
+.form-control,
+.form-select {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #b9d4d8;
+    border-radius: 8px;
+    background-color: #fffafb;
+    color: #347cb3;
+    font-size: 14px;
+    outline: none;
+    transition: 0.3s;
+    margin-bottom: 20px;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: #249ac6;
+    box-shadow: 0 0 0 3px rgba(116, 28, 53, 0.15);
+    background-color: #ffffff;
+}
+
+.form-control::placeholder {
+    color: #23cfc4;
+}
+
+.check {
+    accent-color: #0ab3b6;
+    width: 17px;
+    height: 17px;
+    cursor: pointer;
+}
+
+.form-field {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #057ea0;
+    margin: 15px 0 25px;
+}
+
+button[type="submit"] {
+    width: 100%;
+    padding: 15px;
+    background-color: #2091b3;
+    color: white;
+    border: none;
+    border-radius: 9px;
+    font-size: 15px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button[type="submit"]:hover {
+    background-color: #10b8aa;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(116, 28, 53, 0.25);
+}
+
+.row {
+    row-gap: 15px;
+}
+
+@media (max-width: 600px) {
+    form {
+        padding: 22px;
+    }
+
+    .form-control {
+        font-size: 14px;
+    }
+}
