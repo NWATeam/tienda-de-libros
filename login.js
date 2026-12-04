@@ -1,3 +1,4 @@
+//luis.este codigo sirve para la funcion de los componentes que hay en la pagina de registro login
 const formularioLogin = document.getElementById("loginForm");
 
 formularioLogin.addEventListener("submit", function(event) {
