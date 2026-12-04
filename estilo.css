@@ -1,31 +1,36 @@
 <!-- luis.este codigo sirve para darle mejor visualizacion a la pagina de registro -->
 <!-- ivon. este codigo es para el diseño de login y registro, utilizando un degradado de rojo y negro para el fondo -->
-body{
+
+body {
     background: linear-gradient(135deg, #b80000, #000020);
     min-height: 100vh;
     display: flex;
     justify-content: center;
     align-items: center;
-    font-family: arial,sans-serif;
+    font-family: Arial, sans-serif;
 }
-.login-card{
+
+.login-card {
     width: 100%;
     max-width: 400px;
     padding: 30px;
     border-radius: 15px;
     background-color: aliceblue;
-    box-shadow: 0 8px 25px rgba(red, green, blue, alpha);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
 }
-.login-card h2{
+
+.login-card h2 {
     text-align: center;
     margin-bottom: 25px;
     color: rgb(42, 106, 165);
 }
-.btn-login{
+
+.btn-login {
     width: 100%;
     margin-top: 10px;
 }
-.registro{
+
+.registro {
     text-align: center;
     margin-top: 20px;
-    } 
+}
