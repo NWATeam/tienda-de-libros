@@ -1,5 +1,6 @@
 <!--luis.este codigo sirve para darle funcion a lo que agregaste en html-->
 <!--ivon. aqui se evaluan que los datos esten correctos-->
+
 document.getElementById("registroForm").addEventListener("submit", function (e) {
     e.preventDefault();
 
@@ -7,7 +8,7 @@ document.getElementById("registroForm").addEventListener("submit", function (e) 
     const confirmar = document.getElementById("confirmar").value;
 
     if (password !== confirmar) {
-        alert("Las contraseñas no coinciden.");
+        alert("Passwords do not match.");
         return;
     }
 
@@ -15,7 +16,7 @@ document.getElementById("registroForm").addEventListener("submit", function (e) 
     const control = document.getElementById("control").value.trim();
 
     if (usuarios.some(u => u.control === control)) {
-        alert("Ese número de control ya está registrado.");
+        alert("This student ID is already registered.");
         return;
     }
 
@@ -29,6 +30,6 @@ document.getElementById("registroForm").addEventListener("submit", function (e) 
     });
 
     localStorage.setItem("usuarios", JSON.stringify(usuarios));
-    alert("Cuenta creada. Ahora inicia sesión.");
+    alert("Account created. Now log in.");
     window.location.href = "login.html";
 });
