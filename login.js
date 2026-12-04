@@ -1,6 +1,5 @@
 <!--luis.este codigo sirve para la funcion de los componentes que hay en la pagina de registro login-->
 <!--ivon. aqui se guardan los datos enviados en login y manda alertas si los datos se ingresan mal-->
-
 const formularioLogin = document.getElementById("loginForm");
 
 formularioLogin.addEventListener("submit", function(event) {
@@ -59,3 +58,4 @@ formularioLogin.addEventListener("submit", function(event) {
 
     }
 });
+
