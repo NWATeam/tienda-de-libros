@@ -1,5 +1,5 @@
-//luis.este codigo sirve para darle funcion a lo que agregaste en html
-//ivon. aqui se evaluan que los datos esten correctos 
+<!--luis.este codigo sirve para darle funcion a lo que agregaste en html-->
+<!--ivon. aqui se evaluan que los datos esten correctos-->
 document.getElementById("registroForm").addEventListener("submit", function (e) {
     e.preventDefault();
 
