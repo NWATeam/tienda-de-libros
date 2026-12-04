@@ -1,3 +1,4 @@
+//luis.este codigo sirve para darle funcion a lo que agregaste en html
 document.getElementById("registroForm").addEventListener("submit", function (e) {
     e.preventDefault();
 
