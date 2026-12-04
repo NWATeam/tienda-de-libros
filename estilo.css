@@ -1,4 +1,5 @@
 //luis.este codigo sirve para darle mejor visualizacion a la pagina de registro 
+//ivon. este codigo es unicamente para el diseño del inicio, utilizando un degradado de rojo y negro para el fondo
 body{
     background: linear-gradient(135deg, #b80000, #000020);
     min-height: 100vh;
